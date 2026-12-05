@@ -159,7 +159,7 @@ table([["#", "Member", "Registration No.", "Owned module"]] +
       [[str(i + 1), m[0], m[1], m[2]] for i, m in enumerate(MEMBERS)], [1, 6, 3.6, 6.2])
 story.append(Spacer(1, 0.6 * cm))
 table([["Item", "Value"],
-       ["GitHub repository", "<add URL> (tag: assignment-1)"],
+       ["GitHub repository", "https://github.com/jitendra-bits-pilani/ConvAI-Assignment-1-OralHistoryConsent (branch: sem3-convai-assignment1 / main, tag: assignment-1)"],
        ["Microsoft Stream video", "<add URL> (see STREAM_LINK.txt)"],
        ["Report date", date.today().strftime("%d %B %Y")],
        ["Data", "Synthetic only - no real narrators, credentials or personal data"]], [5, 11.8])
@@ -587,7 +587,7 @@ P("As the course's academic-integrity rules require, we disclose that an AI codi
   "Design decisions, the use-case selection and the evaluation data were checked by the team.")
 h1("13. Links")
 table([["Item", "Link"],
-       ["GitHub repository (tag assignment-1)", "<add URL>"],
+       ["GitHub repository (branch sem3-convai-assignment1 / main, tag assignment-1)", "https://github.com/jitendra-bits-pilani/ConvAI-Assignment-1-OralHistoryConsent"],
        ["Microsoft Stream recording", "<add URL>"]], [6, 10.8])
 h1("14. References")
 for r in [

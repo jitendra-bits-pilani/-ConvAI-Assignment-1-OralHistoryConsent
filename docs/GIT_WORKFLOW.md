@@ -28,7 +28,7 @@ git push
 ## 1. Jitendra – project skeleton
 
 ```bash
-git clone <repo-url> && cd <repo>
+git clone https://github.com/jitendra-bits-pilani/ConvAI-Assignment-1-OralHistoryConsent.git && cd ConvAI-Assignment-1-OralHistoryConsent
 git add .gitignore README.md requirements.txt requirements-docs.txt .env.example pytest.ini \
         src/oralbot/__init__.py src/oralbot/config.py STREAM_LINK.txt
 git commit -m "Project skeleton: config, requirements, env example"

@@ -1,5 +1,7 @@
 # Oral-History Archive Consent & Quotation-Clearance Assistant
 
+Repository: https://github.com/jitendra-bits-pilani/ConvAI-Assignment-1-OralHistoryConsent
+
 **Group 40 · Conversational AI (S1-26_AIMLCZG521) · Assignment 1 – Phase I (Core Implementation)**
 
 A conversational assistant for an oral-history archive. Researchers, teachers and curators ask in plain
@@ -56,7 +58,8 @@ done unless it was.
 ## 4. Setup
 
 ```bash
-git clone <repo-url> && cd Assignment1
+git clone https://github.com/jitendra-bits-pilani/ConvAI-Assignment-1-OralHistoryConsent.git
+cd ConvAI-Assignment-1-OralHistoryConsent
 python -m venv .venv
 # Windows: .venv\Scripts\activate     Linux/Prayogshala: source .venv/bin/activate
 pip install -r requirements.txt
